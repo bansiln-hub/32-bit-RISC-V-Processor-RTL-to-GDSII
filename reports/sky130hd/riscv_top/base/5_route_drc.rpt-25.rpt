@@ -1,0 +1,3 @@
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[96\]\[28\]
+	bbox = (382.2000, 476.9200) - (382.4050, 476.9700) on Layer met1

@@ -1,0 +1,19 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/riscv_top/base/6_1_fill.odb
+read_sdc ./results/sky130hd/riscv_top/base/6_1_fill.sdc
+source /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+write_sdc -no_timestamp ./results/sky130hd/riscv_top/base/6_final.sdc
+write_db ./results/sky130hd/riscv_top/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+OpenRCX is not enabled for this platform or detailed route was skipped.
+estimate_parasitics
+[ERROR EST-0003] missing -placement or -global_routing flag.
+Writing failure checkpoint ./results/sky130hd/riscv_top/base/6_report-failed.odb
+Error: run_step.tcl, 31 EST-0003
+Elapsed time: 0:03.02[h:]min:sec. CPU time: user 2.82 sys 0.30 (102%). Peak memory: 300468KB.

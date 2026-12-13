@@ -1,0 +1,5 @@
+[INFO] Reporting cells prior to loading DEF ...
+	/home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:03.99[h:]min:sec. CPU time: user 3.64 sys 0.34 (99%). Peak memory: 347028KB.

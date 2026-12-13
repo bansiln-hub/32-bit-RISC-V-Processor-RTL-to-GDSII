@@ -1,0 +1,14 @@
+export DESIGN_NAME = riscv_top
+export PLATFORM = sky130hd
+
+export VERILOG_FILES = $(sort $(wildcard $(DESIGN_HOME)/src/riscv32/*.v))
+export SDC_FILE = $(DESIGN_HOME)/$(PLATFORM)/riscv32/constraint.sdc
+
+export CORE_UTILIZATION = 40
+export TNS_END_PERCENT = 100
+export SETUP_REPAIR_PHASES = LEGACY
+export SWAP_ARITH_OPERATORS = 0
+export OPENROAD_HIERARCHICAL = 0
+export SKIP_ANTENNA_REPAIR = 1
+export DETAILED_ROUTE_END_ITERATION = 5
+export SKIP_ANTENNA_REPAIR_POST_DRT = 1

@@ -1,0 +1,90 @@
+violation type: Short
+	srcs: net:_14626_ net:data_mem.memory\[133\]\[12\]
+	bbox = (158.8600, 468.9600) - (159.0000, 469.1000) on Layer met1
+violation type: Short
+	srcs: net:net4843 net:net4096
+	bbox = (412.3200, 477.0600) - (412.4600, 477.1500) on Layer met1
+violation type: Short
+	srcs: net:net4843 net:net4096
+	bbox = (412.3200, 477.0600) - (412.5500, 477.1500) on Layer met1
+violation type: Short
+	srcs: net:VDD net:clknet_0_clk
+	bbox = (490.0600, 483.9200) - (490.2000, 484.4000) on Layer met1
+violation type: Short
+	srcs: net:clknet_0_clk
+	bbox = (490.0600, 483.9200) - (490.2000, 484.4000) on Layer met1
+violation type: Short
+	srcs: net:_13200_ net:net4187
+	bbox = (509.8400, 447.2000) - (509.9800, 447.3400) on Layer met1
+violation type: Short
+	srcs: net:_00813_ net:VSS
+	bbox = (784.9450, 769.5200) - (785.0850, 770.0000) on Layer met1
+violation type: Short
+	srcs: net:_14096_ net:VDD
+	bbox = (813.8350, 320.7200) - (813.9750, 321.2000) on Layer met1
+violation type: Short
+	srcs: net:_01454_ net:VDD
+	bbox = (846.5600, 239.1200) - (846.7000, 239.6000) on Layer met1
+violation type: Short
+	srcs: net:_02495_ net:VDD
+	bbox = (901.3000, 810.3200) - (901.4400, 810.8000) on Layer met1
+violation type: Short
+	srcs: net:_10268_ net:net4730
+	bbox = (337.3400, 443.6300) - (337.3900, 443.7700) on Layer met2
+violation type: Short
+	srcs: net:_10268_ net:net4730
+	bbox = (337.3400, 443.6300) - (337.4800, 443.7700) on Layer met2
+violation type: Short
+	srcs: net:_10268_ net:net4730
+	bbox = (337.3650, 443.6300) - (337.3900, 443.7700) on Layer met2
+violation type: Short
+	srcs: net:_10268_ net:net4730
+	bbox = (337.3650, 443.6300) - (337.4800, 443.7700) on Layer met2
+violation type: Short
+	srcs: net:net3642 net:net3967
+	bbox = (338.2600, 444.1400) - (338.4000, 444.2800) on Layer met2
+violation type: Short
+	srcs: net:net3642 net:net3967
+	bbox = (338.2600, 447.2000) - (338.4000, 447.3400) on Layer met2
+violation type: Short
+	srcs: net:net4163 net:net4434
+	bbox = (410.4800, 482.6100) - (410.6200, 482.7500) on Layer met2
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[96\]\[28\]
+	bbox = (382.2000, 476.9200) - (382.4150, 476.9700) on Layer met1
+violation type: Metal Spacing
+	srcs: net:net4096 net:data_mem.memory\[226\]\[23\]
+	bbox = (412.6950, 476.9800) - (413.0150, 477.0100) on Layer met1
+violation type: Metal Spacing
+	srcs: net:net4096 net:data_mem.memory\[226\]\[23\]
+	bbox = (412.6950, 476.9800) - (413.0150, 477.0450) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_10268_ net:net4730
+	bbox = (337.2500, 443.7700) - (337.3900, 443.8000) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_10268_ net:net4730
+	bbox = (337.2500, 443.7700) - (337.4800, 443.8000) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_10268_ net:net4730
+	bbox = (337.2800, 443.7700) - (337.3900, 443.8000) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_10268_
+	bbox = (337.3400, 442.9200) - (337.3900, 442.9500) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_10268_
+	bbox = (337.3400, 442.9200) - (337.4800, 442.9500) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_10268_
+	bbox = (337.3400, 442.9200) - (337.5050, 442.9500) on Layer met2
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[226\]\[23\]
+	bbox = (412.7800, 477.0100) - (412.9200, 477.1200) on Layer met2
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[226\]\[23\]
+	bbox = (412.7800, 477.0100) - (412.9250, 477.1200) on Layer met2
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[226\]\[23\]
+	bbox = (412.7800, 477.6000) - (412.9200, 477.6300) on Layer met2
+violation type: Metal Spacing
+	srcs: net:data_mem.memory\[226\]\[23\]
+	bbox = (412.7800, 477.6000) - (412.9250, 477.6300) on Layer met2

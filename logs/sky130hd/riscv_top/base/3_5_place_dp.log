@@ -1,0 +1,104 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/riscv_top/base/3_4_place_resized.odb
+read_sdc ./results/sky130hd/riscv_top/base/3_4_place_resized.sdc
+source /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+detailed_placement
+[INFO DPL-0006] Core area: 924422.84 um^2, Instances area: 404285.24 um^2, Utilization: 43.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                   27965
+Diamond Move Success:          27965 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement      62901.8 u
+average displacement        1.6 u
+max displacement            9.8 u
+original HPWL         2333160.8 u
+legalized HPWL        2386836.6 u
+delta HPWL                    2 %
+
+improve_placement -max_displacement "5 1"
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 13600 2720 units.
+[INFO DPL-0320] Collected 12377 fixed cells.
+[INFO DPL-0318] Collected 27965 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (1380, 2720) - (964160, 962880)
+[INFO DPL-0310] Assigned 27965 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 2.387321e+09.
+[INFO DPL-0302] End of matching; objective is 2.386727e+09, improvement is 0.02 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 2.367299e+09.
+[INFO DPL-0307] End of global swaps; objective is 2.367299e+09, improvement is 0.81 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 2.362825e+09.
+[INFO DPL-0309] End of vertical swaps; objective is 2.362825e+09, improvement is 0.19 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 2.362171e+09.
+[INFO DPL-0305] End of reordering; objective is 2.362171e+09, improvement is 0.03 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 559300 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 559300, swaps 61203, moves 167310 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 2.358270e+09, Scratch cost 2.343351e+09, Incremental cost 2.343351e+09, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 2.343351e+09.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.63 percent.
+[INFO DPL-0328] End of random improver; improvement is 0.632596 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 5160 cell flips.
+[INFO DPL-0384] End of flipping; objective is 2.337860e+09, improvement is 0.40 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL          2386836.6 u ( 1226423.2,  1160413.4)
+Final HPWL             2337602.3 u ( 1197649.7,  1139952.6)
+Delta HPWL                  -2.1 % (      -2.3,       -1.8)
+
+Took 6 seconds: improve_placement -max_displacement "5 1"
+optimize_mirroring
+[INFO DPL-0020] Mirrored 1395 instances
+[INFO DPL-0021] HPWL before          2337602.3 u
+[INFO DPL-0022] HPWL after           2336635.1 u
+[INFO DPL-0023] HPWL delta               -0.0 %
+[INFO FLW-0012] Placement violations .
+estimate_parasitics -placement
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 404285 um^2 44% utilization.
+write_sdc -no_timestamp ./results/sky130hd/riscv_top/base/3_5_place_dp.sdc
+write_db ./results/sky130hd/riscv_top/base/3_5_place_dp.odb
+Elapsed time: 0:17.61[h:]min:sec. CPU time: user 22.03 sys 5.74 (157%). Peak memory: 353492KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_5_place_dp           .odb         17       28     1.58      345 d5acf8175e
+3_5_place_dp           .sdc                                       3053ad0b9d
